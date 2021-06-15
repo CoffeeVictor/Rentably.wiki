@@ -29,7 +29,7 @@ Proprietário/Usuário: Dono dos imóveis que serão gerenciados no nosso site
 
 
 ## Diagrama de Casos de Uso
-![Diaagrama de casos de uso - Rentably](https://lh5.googleusercontent.com/a2zv_DqtCLJSzg_DUcUtkJBPGSFyla-oPsKkyuXD2Mx_oVAQtK_skCcXbjPtjNT74PzgJ1GL4Ztb83mYrALG=w1600-h748)
+![DiagramaCasosUsoRentably](https://user-images.githubusercontent.com/49044681/121976413-22d3f900-cd5a-11eb-99f7-6021145545d5.png)
 
 ## Casos de Uso
 ### [UC 001] Fazer cadastro
